@@ -1,0 +1,14 @@
+:root {
+  --primary: #007BFF;
+  --dark: #0D0D0D;
+  --gray: #1A1A1A;
+  --light: #F5F5F5;
+  --whatsapp: #25D366;
+}
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: var(--dark);
+  color: white;
+}
