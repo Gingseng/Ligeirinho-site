@@ -1,31 +1,31 @@
 ﻿const testimonials = [
   {
     name: "João Silva",
-    company: "Empresa XYZ",
+    company: "Cliente",
     text: "Excelente serviço de transporte executivo. Sempre pontuais e profissionais. Recomendo!",
     rating: 5,
   },
   {
     name: "Maria Santos",
-    company: "Consultoria ABC",
+    company: "Cliente",
     text: "O transporte de malotes é seguro e confiável. Nunca tivemos problemas com entregas.",
     rating: 5,
   },
   {
     name: "Carlos Oliveira",
-    company: "Indústria DEF",
+    company: "Cliente",
     text: "Equipe preparada e veículos em ótimo estado. Atendimento 24h é um diferencial.",
     rating: 5,
   },
   {
     name: "Ana Pereira",
-    company: "Comércio GHI",
+    company: "Cliente",
     text: "Serviço de guincho rápido e eficiente. Resolveram meu problema em minutos.",
     rating: 5,
   },
   {
     name: "Roberto Lima",
-    company: "Logística JKL",
+    company: "Cliente",
     text: "Parceria sólida para transporte corporativo. Qualidade e segurança garantidas.",
     rating: 5,
   },
@@ -40,10 +40,10 @@ export default function Testimonials() {
             Depoimentos
           </p>
           <h2 className="mt-3 text-4xl font-black tracking-tight text-white sm:text-5xl">
-            O que clientes corporativos elogiam
+            O que clientes elogiam
           </h2>
           <p className="mx-auto mt-4 max-w-2xl text-base leading-relaxed text-white/65">
-            Depoimentos reais de empresas que usam nossos serviços de transporte executivo, malotes e guincho.
+            Depoimentos reais de clientes que usam nossos serviços de transporte executivo, malotes e guincho.
           </p>
         </div>
 
